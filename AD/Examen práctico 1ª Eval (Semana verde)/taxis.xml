@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<taxis>
+    <taxi matricula="9999XYZ" viajando="false">
+        <marca>Opel</marca>
+        <modelo>Astra</modelo>
+        <conductor>
+            <nombre>Andrés Martín</nombre>
+            <licencia>LIC98765</licencia>
+            <añosAntiguedad>8</añosAntiguedad>
+        </conductor>
+    </taxi>
+    <taxi matricula="8888ABC" viajando="false">
+        <marca>BMW</marca>
+        <modelo>Serie 3</modelo>
+        <conductor>
+            <nombre>Beatriz Gómez</nombre>
+            <licencia>LIC12378</licencia>
+            <añosAntiguedad>5</añosAntiguedad>
+        </conductor>
+    </taxi>
+    <taxi matricula="7777DEF" viajando="false">
+        <marca>Mercedes</marca>
+        <modelo>A200</modelo>
+        <conductor>
+            <nombre>Carlos Ruiz</nombre>
+            <licencia>LIC45612</licencia>
+            <añosAntiguedad>10</añosAntiguedad>
+        </conductor>
+    </taxi>
+</taxis>
